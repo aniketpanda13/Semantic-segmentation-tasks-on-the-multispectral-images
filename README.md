@@ -22,3 +22,9 @@ Each example in the dataset contains the following:
 **Evaluation**
 
 The metric used for evaluation is the mean Intersection over Union (mIoU).   
+
+## 📓 View Complete Jupyter Notebook
+
+GitHub may not render the notebook directly due to an unverified reason.
+
+👉 [Click Here to View Notebook with Outputs](https://nbviewer.org/github/aniketpanda13/Semantic-segmentation-tasks-on-the-multispectral-images/blob/main/code.ipynb)
