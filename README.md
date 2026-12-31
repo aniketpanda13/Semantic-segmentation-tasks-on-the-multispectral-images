@@ -27,4 +27,4 @@ The metric used for evaluation is the mean Intersection over Union (mIoU).
 
 GitHub may not render the notebook directly due to an unverified reason.
 
-👉 [Click Here to View Notebook with Outputs](https://nbviewer.org/github/aniketpanda13/Semantic-segmentation-tasks-on-the-multispectral-images/blob/main/code.ipynb)
+👉 [Click Here to View Notebook with Outputs] https://colab.research.google.com/drive/1mhA19vG8PE2nnvfipSB4gAiIeOKVLwFR?usp=sharing
